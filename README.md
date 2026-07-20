@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**dhruv3-14/dhruv3-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**dhruv314x/dhruv314x** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
