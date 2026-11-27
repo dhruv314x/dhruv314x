@@ -18,7 +18,6 @@ I’m **Yuki**, exploring machine learning through practical, data-focused proje
 
 - 🧠 Interested in **machine learning, feature engineering, and customer analytics**
 - 🛠️ Currently building a **leak-free behavioral feature pipeline**
-- 📍 Based in India
 
 ### Toolkit
 
