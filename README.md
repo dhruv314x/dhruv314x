@@ -4,7 +4,7 @@
 
 **Building useful things with data & code**
 
-<img src="https://github.com/user-attachments/assets/91310cf0-c77b-4573-9f89-c07cdfa39d98" width="180" alt="Falling letters forming YUKI's avatar" />
+<img src="https://github.com/user-attachments/assets/7d398aee-2239-4e60-bf6e-b5d2cd69782c" width="240" alt="Falling letters forming YUKI's avatar" />
 
 *dhruv314x · AI/ML & data*
 
@@ -18,7 +18,17 @@ I’m **Yuki**, exploring machine learning through practical, data-focused proje
 
 - 🧠 Interested in **machine learning, feature engineering, and customer analytics**
 - 🛠️ Currently building a **leak-free behavioral feature pipeline**
+- 📍 Based in India
 
 ### Toolkit
 
 Python · pandas · scikit-learn · Streamlit · Git
+
+### Featured work
+
+**Leak-Free Behavioral Feature Engine**  
+A reproducible Python pipeline that turns Online Retail II transactions into point-in-time customer features. It applies an exclusive prediction cutoff, builds RFM and momentum features, and reports data-quality details.
+
+*Python · feature engineering · customer analytics*
+
+<div align="center"><sub>Curious by default. Careful with the data. Always learning.</sub></div>
