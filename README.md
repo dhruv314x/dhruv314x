@@ -4,7 +4,7 @@
 
 **Building useful things with data & code**
 
-<img src="https://github.com/user-attachments/assets/e359b426-0e82-402c-95a2-ec19320bbaec" width="160" alt="Animated version of YUKI's GitHub avatar" />
+<img src="https://github.com/user-attachments/assets/91310cf0-c77b-4573-9f89-c07cdfa39d98" width="180" alt="Falling letters forming YUKI's avatar" />
 
 *dhruv314x · AI/ML & data*
 
@@ -30,12 +30,5 @@ Python · pandas · scikit-learn · Streamlit · Git
 A reproducible Python pipeline that turns Online Retail II transactions into point-in-time customer features. It applies an exclusive prediction cutoff, builds RFM and momentum features, and reports data-quality details.
 
 *Python · feature engineering · customer analytics*
-
-### GitHub, at a glance
-
-<div align="center">
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=dhruv314x&show_icons=true&hide_border=true&bg_color=0b1020&title_color=7de8f7&text_color=c8d4e3&icon_color=ff78b7&ring_color=ff78b7" alt="GitHub profile statistics" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruv314x&layout=compact&hide_border=true&bg_color=0b1020&title_color=7de8f7&text_color=c8d4e3" alt="Most-used languages on GitHub" />
-</div>
 
 <div align="center"><sub>Curious by default. Careful with the data. Always learning.</sub></div>
