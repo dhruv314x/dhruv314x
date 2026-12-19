@@ -5,22 +5,32 @@
 
 # YUKI
 
-**PHANTOM DEV of MATH, MARKETS, MACHINES & THE COSMOS.**
+**PHANTOM DEV // MATH · MARKETS · MACHINES · COSMOS**
 
-*Math enthusiast obsessed with finding PatTerNs.*
+*Pattern-chaser resting at the bonfire between prototypes, proofs, and boss fights.*
 
-<!-- Tech badges: shields.io for-the-badge style, alternating red (E60012) and near-black (1A1A1A) -->
-![Python](https://img.shields.io/badge/Python-E60012?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-1A1A1A?style=for-the-badge&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-E60012?style=for-the-badge&logo=rust&logoColor=white)
-![Math](https://img.shields.io/badge/Math-1A1A1A?style=for-the-badge&logo=wolframmathematica&logoColor=white)
+<!-- Tech badges: shields.io flat-square style -->
+![Python](https://img.shields.io/badge/Python-E60012?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-1A1A1A?style=flat-square&logo=c&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-E60012?style=flat-square&logo=rust&logoColor=white)
+![Math](https://img.shields.io/badge/Math%20(Prob%20%26%20Stats)-1A1A1A?style=flat-square&logo=wolframmathematica&logoColor=white)
 
 </div>
 
 ---
 
-<!-- THE CREW: Persona 5-inspired SVG panels mapping codenames to core domains -->
-<h3 align="center">THE CREW</h3>
+### // THE BONFIRE (Rest Site)
+
+> No shortcuts. Read the pattern, dodge the noise, take the shot.
+
+Learning in public — sharpening fundamentals one proof, circuit, and prototype at a time.
+
+- **Current Arc:** Python, C, Rust, Probability & Statistics
+- **Highlight:** 99.64 percentile — JEE Main Maths
+
+---
+
+### // THE CREW
 
 <div align="center">
 
@@ -28,32 +38,36 @@
 
 </div>
 
-<!-- STATUS: Current skill levels and milestones in plain text -->
-<h3 align="center">STATUS</h3>
+| Codename | Focus |
+| :--- | :--- |
+| **Oracle** | Math & Probability |
+| **Gambler** | Markets & Prediction |
+| **Tinkerer** | Electronics, C & Rust |
+| **Navigator** | Space & Simulation |
 
-<p align="center">
-  Python Lv. 2 · C Lv. 1 · Rust Lv. 1<br />
-  <strong>99.64 percentile — JEE Main Maths</strong>
-</p>
+---
 
-<!-- TREASURES: Featured repositories with one-line descriptions -->
-<h3 align="center">TREASURES</h3>
+### // TREASURES (Active Quests)
 
-- [tidekeepers-game-night](https://github.com/dhruv314x/tidekeepers-game-night) — Mobile co-op turtle rescue and shoreline base-defense prototype in Rust.
-- [neetcode-submissions](https://github.com/dhruv314x/neetcode-submissions) — Algorithm and data structure problem solutions in Python.
-- [Python-Learning](https://github.com/dhruv314x/Python-Learning) — Exercises and notes from building Python fundamentals.
+- **Main Quest:** [tidekeepers-game-night](https://github.com/dhruv314x/tidekeepers-game-night) (`Rust`) — Mobile co-op turtle rescue and shoreline base-defense prototype built for *Game On Night*.
+- **Side Quests:**
+  - [neetcode-submissions](https://github.com/dhruv314x/neetcode-submissions) (`Python`) — Algorithm and data structure solutions focused on reusable problem-solving patterns.
+  - [Python-Learning](https://github.com/dhruv314x/Python-Learning) (`Python`) — Exercises, drills, and notes from building core Python fluency.
 
-<!-- CURRENT HEIST: What I'm learning right now -->
-<h3 align="center">CURRENT HEIST</h3>
+---
 
-<p align="center">Learning in public: Python, C, probability &amp; statistics.</p>
+### // STATS
 
-<!-- GitHub stats card: Phantom Lab colors (0D0D0D background, E60012 accents, FFFFFF text) -->
 <div align="center">
+
+![Python Lv. 2](https://img.shields.io/badge/Python-Lv.%202-E60012?style=flat-square&logo=python&logoColor=white)
+![C Lv. 1](https://img.shields.io/badge/C-Lv.%201-1A1A1A?style=flat-square&logo=c&logoColor=white)
+![Rust Lv. 1](https://img.shields.io/badge/Rust-Lv.%201-E60012?style=flat-square&logo=rust&logoColor=white)
+
+<br />
 
 ![dhruv314x's GitHub stats](https://github-readme-stats.vercel.app/api?username=dhruv314x&show_icons=true&bg_color=0D0D0D&title_color=E60012&text_color=FFFFFF&icon_color=E60012&border_color=E60012)
 
-<!-- Closing line -->
 *REASON FOR THE HEIST: BECAUSE THE MATH IS BEAUTIFUL.*
 
 </div>
