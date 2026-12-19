@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="THE CREW: Oracle (Math), Gambler (Quant &amp; Prediction), Tinkerer (Electronics), Navigator (Space)">
+  <!-- Card 1: ORACLE — Math -->
+  <g transform="translate(10, 10)">
+    <polygon points="0,0 356,0 344,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+    <polygon points="0,0 132,0 118,82 0,82" fill="#E60012" />
+    <text x="16" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="22" letter-spacing="1.5">ORACLE</text>
+    <text x="148" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Math</text>
+    <text x="148" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">patterns · proofs · probability</text>
+  </g>
+
+  <!-- Card 2: GAMBLER — Quant & Prediction -->
+  <g transform="translate(394, 10)">
+    <polygon points="12,0 356,0 356,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+    <polygon points="12,0 144,0 130,82 0,82" fill="#E60012" />
+    <text x="20" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="21" letter-spacing="1.2">GAMBLER</text>
+    <text x="156" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Quant &amp; Prediction</text>
+    <text x="156" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">markets · edge · signals</text>
+  </g>
+
+  <!-- Card 3: TINKERER — Electronics -->
+  <g transform="translate(10, 108)">
+    <polygon points="0,0 356,0 344,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+    <polygon points="0,0 132,0 118,82 0,82" fill="#E60012" />
+    <text x="12" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="20" letter-spacing="1.2">TINKERER</text>
+    <text x="148" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Electronics</text>
+    <text x="148" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">circuits · hardware · machines</text>
+  </g>
+
+  <!-- Card 4: NAVIGATOR — Space -->
+  <g transform="translate(394, 108)">
+    <polygon points="12,0 356,0 356,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+    <polygon points="12,0 144,0 130,82 0,82" fill="#E60012" />
+    <text x="18" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="19" letter-spacing="1">NAVIGATOR</text>
+    <text x="156" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Space</text>
+    <text x="156" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">orbits · telemetry · cosmos</text>
+  </g>
+</svg>

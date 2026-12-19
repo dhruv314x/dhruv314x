@@ -19,15 +19,14 @@
 
 ---
 
-<!-- THE CREW: Persona 5-inspired roles mapped to core domains -->
+<!-- THE CREW: Persona 5-inspired SVG cards mapping codenames to core domains -->
 ### THE CREW
 
-| Codename | Domain |
-| :--- | :--- |
-| **Oracle** | Math |
-| **Gambler** | Quant & prediction |
-| **Tinkerer** | Electronics |
-| **Navigator** | Space |
+<div align="center">
+
+<img src="assets/crew.svg" width="760" alt="THE CREW: Oracle (Math), Gambler (Quant & Prediction), Tinkerer (Electronics), Navigator (Space)" />
+
+</div>
 
 <!-- STATUS: Current proficiency levels in plain text -->
 ### STATUS
