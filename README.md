@@ -5,22 +5,22 @@
 
 # YUKI
 
-**Phantom dev of math, markets, machines & the cosmos.**
+**PHANTOM DEV of MATH, MARKETS, MACHINES & THE COSMOS.**
 
-*Math enthusiast obsessed with finding patterns.*
+*Math enthusiast obsessed with finding PatTerNs.*
 
-<!-- Tech & Focus Badges: shields.io for-the-badge style, alternating #E60012 red and #0D0D0D black -->
+<!-- Tech badges: shields.io for-the-badge style, alternating red (E60012) and near-black (1A1A1A) -->
 ![Python](https://img.shields.io/badge/Python-E60012?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-0D0D0D?style=for-the-badge&logo=c&logoColor=white)
+![C](https://img.shields.io/badge/C-1A1A1A?style=for-the-badge&logo=c&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-E60012?style=for-the-badge&logo=rust&logoColor=white)
-![Math](https://img.shields.io/badge/Math-0D0D0D?style=for-the-badge&logo=wolframmathematica&logoColor=white)
+![Math](https://img.shields.io/badge/Math-1A1A1A?style=for-the-badge&logo=wolframmathematica&logoColor=white)
 
 </div>
 
 ---
 
-<!-- THE CREW: Persona 5-inspired SVG cards mapping codenames to core domains -->
-### THE CREW
+<!-- THE CREW: Persona 5-inspired SVG panels mapping codenames to core domains -->
+<h3 align="center">THE CREW</h3>
 
 <div align="center">
 
@@ -28,29 +28,29 @@
 
 </div>
 
-<!-- STATUS: Current proficiency levels in plain text -->
-### STATUS
+<!-- STATUS: Current skill levels in plain text -->
+<h3 align="center">STATUS</h3>
 
-Python Lv. 2 · C Lv. 1 · Rust Lv. 1
+<p align="center">Python Lv. 2 · C Lv. 1 · Rust Lv. 1</p>
 
 <!-- TREASURES: Featured repositories with one-line descriptions -->
-### TREASURES
+<h3 align="center">TREASURES</h3>
 
 - [tidekeepers-game-night](https://github.com/dhruv314x/tidekeepers-game-night) — Mobile co-op turtle rescue and shoreline base-defense prototype in Rust.
 - [neetcode-submissions](https://github.com/dhruv314x/neetcode-submissions) — Algorithm and data structure problem solutions in Python.
 - [Python-Learning](https://github.com/dhruv314x/Python-Learning) — Exercises and notes from building Python fundamentals.
 
-<!-- CURRENT HEIST: Active learning focus -->
-### CURRENT HEIST
+<!-- CURRENT HEIST: What I'm learning right now -->
+<h3 align="center">CURRENT HEIST</h3>
 
-Learning in public: Python, C, probability & statistics.
+<p align="center">Learning in public: Python, C, probability &amp; statistics.</p>
 
-<!-- GitHub Stats Card: Custom Phantom Lab colors (#0D0D0D bg, #E60012 accents, #FFFFFF text) -->
+<!-- GitHub stats card: Phantom Lab colors (0D0D0D background, E60012 accents, FFFFFF text) -->
 <div align="center">
 
 ![dhruv314x's GitHub stats](https://github-readme-stats.vercel.app/api?username=dhruv314x&show_icons=true&bg_color=0D0D0D&title_color=E60012&text_color=FFFFFF&icon_color=E60012&border_color=E60012)
 
-<!-- Closing Line: Bold motto -->
-***Reason for the heist: BECAUSE THE MATH IS BEAUTIFUL.***
+<!-- Closing line -->
+*REASON FOR THE HEIST: BECAUSE THE MATH IS BEAUTIFUL.*
 
 </div>
