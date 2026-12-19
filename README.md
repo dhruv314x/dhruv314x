@@ -28,10 +28,13 @@
 
 </div>
 
-<!-- STATUS: Current skill levels in plain text -->
+<!-- STATUS: Current skill levels and milestones in plain text -->
 <h3 align="center">STATUS</h3>
 
-<p align="center">Python Lv. 2 · C Lv. 1 · Rust Lv. 1</p>
+<p align="center">
+  Python Lv. 2 · C Lv. 1 · Rust Lv. 1<br />
+  <strong>99.64 percentile — JEE Main Maths</strong>
+</p>
 
 <!-- TREASURES: Featured repositories with one-line descriptions -->
 <h3 align="center">TREASURES</h3>
