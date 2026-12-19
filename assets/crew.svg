@@ -1,37 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" role="img" aria-label="THE CREW: Oracle (Math), Gambler (Quant &amp; Prediction), Tinkerer (Electronics), Navigator (Space)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" role="img" aria-label="THE CREW: Oracle (Math), Gambler (Quant &amp; Prediction), Tinkerer (Electronics), Navigator (Space)">
+  <style>
+    @keyframes slideLeft {
+      0% { opacity: 0; transform: translateX(-28px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes slideRight {
+      0% { opacity: 0; transform: translateX(28px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes borderPulse {
+      0%, 100% { stroke: #E60012; }
+      50% { stroke: #FF3B4E; }
+    }
+    @keyframes tagPulse {
+      0%, 100% { fill: #E60012; }
+      50% { fill: #FF1E32; }
+    }
+    @keyframes sheen {
+      0% { transform: translateX(-160px); opacity: 0; }
+      20% { opacity: 0.22; }
+      50% { transform: translateX(420px); opacity: 0; }
+      100% { transform: translateX(420px); opacity: 0; }
+    }
+    .c1 { animation: slideLeft 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .c2 { animation: slideRight 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both; }
+    .c3 { animation: slideLeft 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both; }
+    .c4 { animation: slideRight 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both; }
+    .card-bg { animation: borderPulse 3s ease-in-out infinite; }
+    .tag { animation: tagPulse 3s ease-in-out infinite; }
+    .sweep { animation: sheen 4.5s ease-in-out infinite; }
+    .sweep-d1 { animation-delay: 0.5s; }
+    .sweep-d2 { animation-delay: 1.1s; }
+    .sweep-d3 { animation-delay: 1.7s; }
+    .sweep-d4 { animation-delay: 2.3s; }
+  </style>
+
+  <defs>
+    <clipPath id="clip-left">
+      <polygon points="0,0 376,0 364,82 0,82" />
+    </clipPath>
+    <clipPath id="clip-right">
+      <polygon points="12,0 376,0 376,82 0,82" />
+    </clipPath>
+  </defs>
+
   <!-- Card 1: ORACLE — Math -->
   <g transform="translate(10, 10)">
-    <polygon points="0,0 356,0 344,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
-    <polygon points="0,0 132,0 118,82 0,82" fill="#E60012" />
-    <text x="16" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="22" letter-spacing="1.5">ORACLE</text>
-    <text x="148" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Math</text>
-    <text x="148" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">patterns · proofs · probability</text>
+    <g class="c1" clip-path="url(#clip-left)">
+      <polygon class="card-bg" points="0,0 376,0 364,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+      <polygon class="tag" points="0,0 124,0 112,82 0,82" fill="#E60012" />
+      <polygon class="sweep sweep-d1" points="0,0 44,0 24,82 -20,82" fill="#FFFFFF" opacity="0" />
+      <text x="15" y="48" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="21" letter-spacing="1.5">ORACLE</text>
+      <text x="136" y="37" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Math</text>
+      <text x="136" y="59" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="10.5">patterns · proofs · probability</text>
+    </g>
   </g>
 
   <!-- Card 2: GAMBLER — Quant & Prediction -->
-  <g transform="translate(394, 10)">
-    <polygon points="12,0 356,0 356,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
-    <polygon points="12,0 144,0 130,82 0,82" fill="#E60012" />
-    <text x="20" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="21" letter-spacing="1.2">GAMBLER</text>
-    <text x="156" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Quant &amp; Prediction</text>
-    <text x="156" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">markets · edge · signals</text>
+  <g transform="translate(414, 10)">
+    <g class="c2" clip-path="url(#clip-right)">
+      <polygon class="card-bg" points="12,0 376,0 376,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+      <polygon class="tag" points="12,0 136,0 124,82 0,82" fill="#E60012" />
+      <polygon class="sweep sweep-d2" points="0,0 44,0 24,82 -20,82" fill="#FFFFFF" opacity="0" />
+      <text x="18" y="48" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="20" letter-spacing="1.2">GAMBLER</text>
+      <text x="148" y="37" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Quant &amp; Prediction</text>
+      <text x="148" y="59" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="10.5">markets · edge · signals</text>
+    </g>
   </g>
 
   <!-- Card 3: TINKERER — Electronics -->
   <g transform="translate(10, 108)">
-    <polygon points="0,0 356,0 344,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
-    <polygon points="0,0 132,0 118,82 0,82" fill="#E60012" />
-    <text x="12" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="20" letter-spacing="1.2">TINKERER</text>
-    <text x="148" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Electronics</text>
-    <text x="148" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">circuits · hardware · machines</text>
+    <g class="c3" clip-path="url(#clip-left)">
+      <polygon class="card-bg" points="0,0 376,0 364,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+      <polygon class="tag" points="0,0 124,0 112,82 0,82" fill="#E60012" />
+      <polygon class="sweep sweep-d3" points="0,0 44,0 24,82 -20,82" fill="#FFFFFF" opacity="0" />
+      <text x="11" y="48" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="19" letter-spacing="1.1">TINKERER</text>
+      <text x="136" y="37" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Electronics</text>
+      <text x="136" y="59" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="10.5">circuits · hardware · machines</text>
+    </g>
   </g>
 
   <!-- Card 4: NAVIGATOR — Space -->
-  <g transform="translate(394, 108)">
-    <polygon points="12,0 356,0 356,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
-    <polygon points="12,0 144,0 130,82 0,82" fill="#E60012" />
-    <text x="18" y="47" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="19" letter-spacing="1">NAVIGATOR</text>
-    <text x="156" y="38" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Space</text>
-    <text x="156" y="60" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="12">orbits · telemetry · cosmos</text>
+  <g transform="translate(414, 108)">
+    <g class="c4" clip-path="url(#clip-right)">
+      <polygon class="card-bg" points="12,0 376,0 376,82 0,82" fill="#0D0D0D" stroke="#E60012" stroke-width="2.5" />
+      <polygon class="tag" points="12,0 136,0 124,82 0,82" fill="#E60012" />
+      <polygon class="sweep sweep-d4" points="0,0 44,0 24,82 -20,82" fill="#FFFFFF" opacity="0" />
+      <text x="16" y="48" fill="#FFFFFF" font-family="Impact, 'Arial Black', sans-serif" font-size="18" letter-spacing="1">NAVIGATOR</text>
+      <text x="148" y="37" fill="#FFFFFF" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">Space</text>
+      <text x="148" y="59" fill="#B3B3B3" font-family="'Courier New', monospace" font-size="10.5">orbits · telemetry · cosmos</text>
+    </g>
   </g>
 </svg>
